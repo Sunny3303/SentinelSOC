@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+alerts/alerts.json
+database/soc.db

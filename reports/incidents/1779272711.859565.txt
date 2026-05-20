@@ -1,0 +1,10 @@
+========== SentinelSOC Incident Report ==========
+
+Threat Type : Brute Force Attack
+Severity    : High
+Source      : windows.log
+IP Address  : 192.168.1.99
+MITRE ID    : T1110
+Timestamp   : 2026-05-20 15:55:11.859249
+
+================================================

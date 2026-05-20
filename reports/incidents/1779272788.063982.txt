@@ -1,0 +1,10 @@
+========== SentinelSOC Incident Report ==========
+
+Threat Type : Network Reconnaissance
+Severity    : Medium
+Source      : kali.log
+IP Address  : 192.168.1.0
+MITRE ID    : T1046
+Timestamp   : 2026-05-20 15:56:28.063611
+
+================================================

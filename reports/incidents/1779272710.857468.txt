@@ -1,0 +1,10 @@
+========== SentinelSOC Incident Report ==========
+
+Threat Type : Privilege Escalation
+Severity    : Critical
+Source      : linux.log
+IP Address  : Unknown
+MITRE ID    : T1068
+Timestamp   : 2026-05-20 15:55:10.857071
+
+================================================
